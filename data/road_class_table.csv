@@ -1,0 +1,13 @@
+highway,vehicles_per_day,pm10_g_per_km,nox_g_per_km,note
+motorway,40000,0.213,2.12,ASSUMED traffic - replace with counts if you find them
+motorway_link,20000,0.213,2.12,ASSUMED: half of parent class
+trunk,30000,0.213,2.12,ASSUMED
+trunk_link,15000,0.213,2.12,ASSUMED: half of parent class
+primary,15000,0.213,2.12,ASSUMED
+primary_link,7500,0.213,2.12,ASSUMED: half of parent class
+secondary,8000,0.213,2.12,ASSUMED
+secondary_link,4000,0.213,2.12,ASSUMED: half of parent class
+tertiary,3000,0.213,2.12,ASSUMED
+tertiary_link,1500,0.213,2.12,ASSUMED: half of parent class
+unclassified,1000,0.213,2.12,ASSUMED
+residential,400,0.213,2.12,ASSUMED
